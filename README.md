@@ -1,8 +1,8 @@
-# Dashcam Firmware – feedback
+# Dashenka – feedback
 
-Bug reports and ideas for our community firmware for dashcams.
+Bug reports and ideas for Dashenka, our community firmware for dashcams.
 Camera models today: **VIOFO A329S**.
-Project website: **[dashcam-firmware.github.io](https://dashcam-firmware.github.io/)**
+Project website: **[dashenka-firmware.github.io](https://dashenka-firmware.github.io/)**
 
 This is an independent community project. It is not made, supported or endorsed by VIOFO.
 The firmware source is not published here – this repository only collects reports and ideas.
@@ -36,5 +36,5 @@ The firmware source is not published here – this repository only collects repo
 ## Support the project
 
 The firmware is free and the same for everyone – there are no paid features.
-If it helps you and you want to, you can leave a voluntary tip on **[Ko-fi](https://ko-fi.com/dashcamfirmware)**.
+If it helps you and you want to, you can leave a voluntary tip on **[Ko-fi](https://ko-fi.com/dashenka)**.
 Tips support the ongoing work and help buy test cameras of other models.
